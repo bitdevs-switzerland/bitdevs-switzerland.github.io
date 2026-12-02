@@ -6,9 +6,9 @@ title: "Socratic Seminar Lugano 5"
 
 ## Announcements
 
-Please join us for our next Socratic Seminar at PlanB Expo in Lugano on Wednesday December 9th from 5:00 PM.
+Please join us for our next Socratic Seminar at the Patio del [PoW.space in Lugano](https://pow.space) on Wednesday December 9th from 5:00 PM. A special thank you to **PoW.space** for hosting us.
 
-**Location:** [PlanB Expo, Via Giuseppe Motta 7A, 6900 Lugano](https://maps.app.goo.gl/f7CyGJLzxq5ZDmdi8)
+**Location:** [Patio del PoW Space, Contrada di Sassello 10, 6900 Lugano](https://maps.app.goo.gl/kNMFrJZXtPzKAzMf9)
 
 **Moderators:** [Vincenzo Palazzo](https://x.com/PalazzoVincenzo) and [Jaromil](https://x.com/jaromil)
 
