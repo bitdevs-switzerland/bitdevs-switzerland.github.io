@@ -16,7 +16,7 @@ Please join us for our next Socratic Seminar at PlanB Expo in Lugano on **[DATE 
 
 **Special guests:** [Giacomo Zucco](https://x.com/giacomozucco) and [l0rinc](https://github.com/l0rinc)
 
-Join our [Telegram group](https://t.me/+QVmFPp07Gtw5MGM8)!
+Join the [Satoshi Spritz Lugano](https://satoshispritz.it/gruppi/lugano.html) community!
 
 ## Topics
 
